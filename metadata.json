@@ -1,0 +1,6 @@
+{
+  "name": "DashForge AI",
+  "description": "تطبيق ذكاء اصطناعي لإنشاء وإكمال مراحل Geometry Dash وتصديرها بصيغة 2.2 (.gmd)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

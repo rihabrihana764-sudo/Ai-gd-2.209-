@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">DashForge AI</string>
+    <string name="nav_studio">الاستوديو</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="hero_badge">GD 2.207 • .GMD</string>
+    <string name="hero_subtitle">اصنع وأكمل مراحل Geometry Dash بالذكاء الاصطناعي</string>
+    <string name="mode_create">مرحلة جديدة</string>
+    <string name="mode_complete">إكمال مرحلة</string>
+    <string name="btn_generate">اصنع المرحلة بالذكاء الاصطناعي</string>
+    <string name="btn_complete">أكمل المرحلة بالذكاء الاصطناعي</string>
+    <string name="btn_download_gmd">تحميل بصيغة GD 2.2 (.gmd)</string>
+    <string name="btn_save_as">حفظ باسم</string>
+    <string name="btn_share">مشاركة</string>
+    <string name="btn_extend">إكمال بمقطع إضافي</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_play_preview">تشغيل المعاينة</string>
+    <string name="cd_pause_preview">إيقاف المعاينة</string>
+    <string name="cd_zoom_in">تكبير المخطط</string>
+    <string name="cd_zoom_out">تصغير المخطط</string>
+    <string name="cd_delete_level">حذف المرحلة</string>
+    <string name="cd_download_level">تحميل ملف المرحلة</string>
+    <string name="cd_hero_banner">خلفية استوديو مراحل Geometry Dash</string>
+    <string name="cd_empty_vault">صورة مكعب مخطط هولوغرافي</string>
+</resources>
